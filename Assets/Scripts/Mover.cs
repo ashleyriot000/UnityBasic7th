@@ -15,7 +15,9 @@ public class Mover : MonoBehaviour
     public float speed = 3f;                //이동 속도(㎧)
     public Transform targetCamera;
 
-   
+   /// <summary>
+   /// 화면을 그릴때마다 한번 호출
+   /// </summary>
     void Update()
     {
         //Translate(이동 방향 * 속도 * 시간의 변화량) => 현재 위치에서 파라메터에 입력한 벡터값만큼 이동.
