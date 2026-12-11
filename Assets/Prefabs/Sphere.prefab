@@ -125,3 +125,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cffdeef79bba49e448c4ac9506ba798c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ClickDestroy
+  clip: {fileID: 8300000, guid: 830480c4074dfdb4e93692412876d7e1, type: 3}
