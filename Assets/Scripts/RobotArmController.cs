@@ -13,7 +13,7 @@ public class RobotArmController : MonoBehaviour
 
         if (anim != null)
         {
-            anim.SetBool("IsOn", false);
+            anim.SetBool("IsOn", true);
         }
     }
 
@@ -29,6 +29,8 @@ public class RobotArmController : MonoBehaviour
     {
         if (anim == null)
             return;
+
+        Debug.Log("TryGrab");
         anim.SetTrigger("Grab");
     }
 
