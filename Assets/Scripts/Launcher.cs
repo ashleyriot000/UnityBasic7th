@@ -9,6 +9,12 @@ public class Launcher : MonoBehaviour
 
     private bool _isPressed = false;
     private float _nextLaunchTime;
+
+    private void Start()
+    {
+        //커서를 화면 정가운데에 고정시키고 보이지 않게 함.
+        Cursor.lockState = CursorLockMode.Locked;
+    }
     public void OnAttack(InputValue value)
     {
         _isPressed = value.isPressed;
