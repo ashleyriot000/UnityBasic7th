@@ -4,7 +4,7 @@
 PlayerSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 28
-  productGUID: 00000000000000000000000000000000
+  productGUID: 69e8a37253bff614090d6b0467d4d728
   AndroidProfiler: 0
   AndroidFilterTouchesWhenObscured: 0
   AndroidEnableSustainedPerformanceMode: 0
@@ -943,7 +943,7 @@ PlayerSettings:
   cloudProjectId: 0de3bfb0-38b7-456d-bab3-e305a10f7bf4
   framebufferDepthMemorylessMode: 0
   qualitySettingsNames: []
-  projectName: distributionCenter_Visuals
+  projectName: UnityBasic 2026-12-09_08-56-21
   organizationId: ashleyr
   cloudEnabled: 0
   legacyClampBlendShapeWeights: 0
