@@ -1474,6 +1474,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &521867138 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8849281202868847387, guid: a176516018cf3d24dbba1783442b2abe, type: 3}
+  m_PrefabInstance: {fileID: 816611827}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &539416988
 GameObject:
   m_ObjectHideFlags: 0
@@ -2008,7 +2013,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 8849281202868847387, guid: a176516018cf3d24dbba1783442b2abe, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 819209310}
   m_SourcePrefab: {fileID: 100100000, guid: a176516018cf3d24dbba1783442b2abe, type: 3}
 --- !u!1 &818715855
 GameObject:
@@ -2127,6 +2135,19 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 8179987122438691233, guid: a176516018cf3d24dbba1783442b2abe, type: 3}
   m_PrefabInstance: {fileID: 816611827}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &819209310
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 521867138}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b57f5b20761550241b4165b404db80e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Health
+  maxHealth: 10
 --- !u!1 &855263183
 GameObject:
   m_ObjectHideFlags: 0
@@ -5257,10 +5278,10 @@ MonoBehaviour:
   watchableAngle: 30
   watchRotateSpeed: 20
   watchRotateAngle: 15
-  explosionEffect: {fileID: 0}
+  explosionEffect: {fileID: 1121192042590650, guid: e1b08032bec16ba4eb1ae23cbd572664, type: 3}
   interval: 1
   explosionDistance: 1
-  explosionDMG: 1
+  explosionDMG: 3
 --- !u!195 &2003179884
 NavMeshAgent:
   m_ObjectHideFlags: 0

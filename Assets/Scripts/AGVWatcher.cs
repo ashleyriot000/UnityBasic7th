@@ -109,7 +109,12 @@ public class AGVWatcher : MonoBehaviour
 
         if(distance < explosionDistance)
         {
-            //폭발
+            //폭발 이펙트 생성
+            Instantiate<GameObject>(explosionEffect, transform.position, transform.rotation);
+            //Health 컴포넌트를 찾아서 TakeDamage메서드 호출하기(?키워드를 이용해서 못찾으면 호출하지 않게)
+            target.GetComponent<Health>()?.TakeDamage(explosionDMG);
+            //자폭으로 파괴하기
+            Destroy(gameObject);
         }
 
         if (_nextTime > Time.time)
