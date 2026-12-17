@@ -1,0 +1,40 @@
+{
+    "TimeDataLog": [
+        {
+            "StepName": "Total Time",
+            "TimeInSeconds": 16,
+            "FormattedTime": "0:16",
+            "InTrainingMode": false
+        },
+        {
+            "StepName": "MotoAssemblyTrainingStep13b",
+            "TimeInSeconds": 3,
+            "FormattedTime": "0:03",
+            "InTrainingMode": true
+        },
+        {
+            "StepName": "MotoAssemblyTrainingStep13b",
+            "TimeInSeconds": 0,
+            "FormattedTime": "0:00",
+            "InTrainingMode": false
+        },
+        {
+            "StepName": "MotoAssemblyTrainingStep1",
+            "TimeInSeconds": 4,
+            "FormattedTime": "0:04",
+            "InTrainingMode": false
+        },
+        {
+            "StepName": "MotoAssemblyTrainingStep1",
+            "TimeInSeconds": 4,
+            "FormattedTime": "0:04",
+            "InTrainingMode": false
+        },
+        {
+            "StepName": "MotoAssemblyTrainingStep1",
+            "TimeInSeconds": 4,
+            "FormattedTime": "0:04",
+            "InTrainingMode": false
+        }
+    ]
+}
